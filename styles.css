@@ -420,3 +420,9 @@ footer .fine a{color:var(--on-forest-muted)}
 .gh-concept .pack-img{order:2}
 .gh-concept .link-arrow{margin-top:28px}
 @media (max-width:900px){.gh-concept{grid-template-columns:1fr}.gh-concept .pack-img{order:0}}
+
+.gh-types{margin-top:0}
+.gh-types article{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.gh-types img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gh-types h3{padding:22px 24px 0}
+.gh-types p{padding:0 24px 24px}
