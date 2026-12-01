@@ -413,3 +413,10 @@ button[disabled]{opacity:.6;cursor:wait}
 .btn.line.light:hover{border-color:var(--on-forest)}
 footer .fine a{color:var(--on-forest-muted)}
 .reg-consent a{color:inherit;text-underline-offset:3px}
+
+.gh-tag{display:inline-block;font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--saffron-ink);background:rgba(224,154,45,.14);padding:5px 12px;border-radius:999px}
+.pillar .gh-tag+h3,.pack-copy .gh-tag+h2{margin-top:14px}
+.gh-concept{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.gh-concept .pack-img{order:2}
+.gh-concept .link-arrow{margin-top:28px}
+@media (max-width:900px){.gh-concept{grid-template-columns:1fr}.gh-concept .pack-img{order:0}}
